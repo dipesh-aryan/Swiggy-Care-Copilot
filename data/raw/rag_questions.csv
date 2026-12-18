@@ -1,0 +1,14 @@
+
+question,expected_policy_id
+"My order arrived 70 minutes after the promised delivery time. What compensation will I get?",P01
+"My refund was approved. How long will it take to reach my account?",P02
+"I received a different food item from what I ordered. What can I do?",P03
+"The food I received was cold and poor in quality. Can I complain?",P04
+"My payment was deducted but my order was not confirmed. When will I get my money back?",P05
+"I placed a cash on delivery order. Can I pay online instead?",P06
+"I want to cancel my order. Is cancellation still possible?",P07
+"My promo code is not working at checkout. What should I check?",P08
+"I want to change the mobile number registered to my account. How can I do that?",P09
+"The app keeps crashing when I try to place an order. What should I do?",P10
+"I am a Gold member. What benefits do I receive?",P11
+"I have already contacted customer support but my issue is unresolved. How can I escalate it?",P12
